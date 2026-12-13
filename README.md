@@ -6,12 +6,34 @@ A perfume shopping web application with a real COBOL business-logic backend.
 
 Aroma Alchemist lets customers browse perfumes, choose quantities, and calculate an order total. The browser sends the selected quantities to a Node.js API. The API passes those quantities to a compiled GnuCOBOL program. COBOL validates available stock and calculates the subtotal, discount, and final total. The API returns COBOL's result to the website.
 
+## Microsoft Learn Achievement
+
+Completed the Code with GitHub Codespaces training.
+
+https://learn.microsoft.com/api/achievements/share/en-us/SyrhelDavid-5396/8MYP47AW?sharingId=9FDE598E23D1E9F9
+
+## Website Preview
+
+https://psychic-potato-pjqx7jwp4x5xh99vg-3000.app.github.dev/
+
+
 ## Technology
 
 - **UI:** HTML, CSS, JavaScript
 - **API:** Node.js and Express
 - **Business logic:** GnuCOBOL
 - **Development environment:** GitHub Codespaces
+
+## Project Features
+
+- View available perfumes and prices.
+- Choose a perfume and enter the desired quantity.
+- Calculate item subtotals and total cart amount.
+- Get a 10% discount when the purchase reaches PHP 400.00.
+- Process customer payments.
+- Calculate and display change.
+- Exit the ordering system.
+
 
 ## Products
 
@@ -100,3 +122,4 @@ aroma-alchemist/
 **Syrhel Mae David**
 
 Educational project demonstrating a web interface, API integration, and COBOL backend business logic.
+An Activity in COBOL Online Shopping Application. 
