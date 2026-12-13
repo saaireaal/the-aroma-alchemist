@@ -1,0 +1,15 @@
+{
+  "name": "aroma-alchemist",
+  "version": "1.0.0",
+  "private": true,
+  "description": "A perfume shopping web application powered by a COBOL business-logic backend.",
+  "main": "server.js",
+  "scripts": {
+    "build:cobol": "mkdir -p bin && cobc -x -free cobol/aroma-alchemist.cob -o bin/aroma-alchemist",
+    "start": "node server.js",
+    "dev": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.21.2"
+  }
+}
